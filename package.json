@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint",
-    "test": "node --test tests/game.test.cjs tests/sessions.test.cjs tests/session-route.test.cjs"
+    "test": "node --test tests/game.test.cjs tests/sessions.test.cjs tests/session-route.test.cjs tests/board-camera.test.cjs"
   },
   "dependencies": {
     "firebase": "^12.19.0",
